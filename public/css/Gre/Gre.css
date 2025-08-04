@@ -28,16 +28,23 @@ body {
     padding: 6.4rem 2rem;
     color: var(--white);
     position: relative;
+    width: 100vw;
   }
 
   .hero-content {
-    max-width: 1200px;
+    /* max-width: 1400px;
     margin: 0 auto;
     animation: fadeInDown 0.5s ease;
     display: flex;
     flex-direction: column;
     justify-items: center;
-    align-items: center;
+    align-items: center; */
+    
+    max-width: 1200px;
+    margin: 0 auto;
+    animation: fadeInDown 0.5s ease;
+    display: flex;
+    flex-direction: column;
   }
 
 
@@ -287,6 +294,8 @@ body {
     .hero-content{
         text-align: center;
         margin-top: 50px;
+        
+        
     }
     .hero-content h1 {
         font-size: 2rem;
